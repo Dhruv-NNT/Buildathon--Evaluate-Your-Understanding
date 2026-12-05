@@ -1,0 +1,6 @@
+{
+  "name": "LociAI",
+  "description": "Turn what you read into a world you remember. AI-powered 3D memory palace built with Gemini and Three.js.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
